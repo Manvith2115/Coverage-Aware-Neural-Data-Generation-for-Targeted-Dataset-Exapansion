@@ -1,0 +1,21 @@
+project:
+  name: coverage_aware_data_generation
+  random_seed: 42
+
+dataset:
+  format: csv
+  numerical_features: []
+  categorical_features: []
+
+representation:
+  model: ft_transformer
+  embedding_dim: 32
+
+coverage:
+  method: clustering
+  n_clusters: 10
+
+generation:
+  model: cvae
+  latent_dim: 16
+  samples_per_region: 100
