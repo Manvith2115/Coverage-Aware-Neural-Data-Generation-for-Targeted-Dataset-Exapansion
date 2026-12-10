@@ -12,6 +12,7 @@ env/
 data/raw/*
 data/processed/*
 data/generated/*
+data/evaluation/*
 
 # Model checkpoints
 models/*

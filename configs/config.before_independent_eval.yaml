@@ -1,0 +1,31 @@
+
+project:
+  name: coverage_aware_data_generation
+  random_seed: 42
+
+dataset:
+  file_path: data/raw/biased_mixed_train.csv
+  reference_file_path: data/evaluation/reference_mixed_features.csv
+  format: csv
+  features:
+    numerical: []
+    categorical: []
+    excluded: []
+
+representation:
+  model: ft_transformer
+  embedding_dim: 32
+
+coverage:
+  method: clustering
+  n_clusters: 3
+  mode: training_only
+
+generation:
+  model: cvae
+  latent_dim: 8
+  samples_per_region: 20
+  total_budget: 60
+  target_cluster: null
+
+
